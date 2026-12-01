@@ -43,7 +43,7 @@ _flutter.buildConfig = {"engineRevision":"89c39edfdfae2949f6806e4a315c0c08522238
 
 {
   // The deployment build fills this path. Local Flutter runs use the app root.
-  const releasePath = "releases/8a08d91de894b0144c9c/";
+  const releasePath = "releases/f17d9dfb6e267df39782/";
   const releaseBase = new URL(releasePath, document.baseURI).href;
   _flutter.loader.load({
     config: {entrypointBaseUrl: releaseBase, assetBase: releaseBase},
